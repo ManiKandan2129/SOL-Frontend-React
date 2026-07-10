@@ -1,0 +1,146 @@
+.side-menu {
+    height: 100%;
+    width: 320px;
+    position: fixed;
+    top: 0;
+    left: -320px;
+    background-color: #1D1D1D;
+    color: white;
+    transition: left 0.3s ease;
+    padding-top: 30px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+    z-index: 1100;
+    overflow-y: scroll;
+
+  }
+
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(168, 168, 168, 0.5);
+    z-index: 1000;
+  }
+  
+  .side-menu.open {
+    left: 0;
+  }
+  
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  li {
+    padding: 1rem;
+    color: white;
+    cursor: pointer;
+    border-bottom: 1px solid #383838;
+    font-size: 18px;
+  }
+  
+  li:hover {
+    background-color: #575757;
+  }
+  
+  .CloseIcon {
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 25px;
+  }
+  
+  button:hover {
+    background-color: #575757;
+  }
+
+  
+
+  .sidebar-profile-icon{
+    height: 30px;
+  }
+
+  .profile-container{
+    display: flex;
+    padding: 1rem;
+    gap: 15px;
+    border-bottom: 1px solid #383838;
+  }
+
+  /* .account-text{
+    margin-top: 5px;
+  } */
+
+  .sideMenu-bottom-social{
+   margin-top: 20px;
+  }
+
+  .sideMenu-bottom-icon{
+    padding: 0;
+    border: 1px solid #383838;
+    padding: 25px 0;
+  }
+
+
+  /* Custom Scrollbar for WebKit browsers (Chrome, Safari) */
+.side-menu::-webkit-scrollbar {
+  width: 8px; /* Scrollbar width */
+}
+
+.side-menu::-webkit-scrollbar-track {
+  background: #1D1D1D; /* Background of the scrollbar track */
+}
+
+.side-menu::-webkit-scrollbar-thumb {
+  background-color: #575757; /* Scrollbar color */
+  border-radius: 10px; /* Rounded edges for the scrollbar */
+  border: 2px solid #1D1D1D; /* Adds space around the thumb */
+}
+
+.side-menu::-webkit-scrollbar-thumb:hover {
+  background-color: #A8A8A8; /* Color when hovered */
+}
+
+/* For Firefox */
+.side-menu {
+  scrollbar-width: thin; /* Thin scrollbar */
+  scrollbar-color: #575757 #1D1D1D; /* Thumb color and track color */
+}
+
+.dropdown-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+}
+
+.dropdown-icon {
+  margin-left: auto;
+}
+
+.dropdown-toggle::after {
+  display: none; 
+}
+
+.dropdown-content {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-content li {
+  padding-left: 2rem;
+  color: white;
+  cursor: pointer;
+  border-bottom: 1px solid #383838;
+  font-size: 16px;
+}
+
+.dropdown-content li:hover {
+  background-color: #575757;
+}
+
+  

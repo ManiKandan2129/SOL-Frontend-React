@@ -1,0 +1,46 @@
+.Bottom-Nav{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.3);
+    background-color: white;
+    z-index: 1000; 
+}
+
+.nav-item button {
+    background: none;
+    border: none;
+    color: black;
+    font-size: 12px;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin: 0; 
+    padding: 0; 
+    line-height: 1;
+}
+
+.bottom-icon-home,
+.bottom-icon-star,
+.bottom-icon-heart,
+.bottom-icon-shop,
+.bottom-icon-bag {
+    height: 24px; 
+    width: 24px; 
+    display: block; 
+}
+
+.nav-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex: 1 1 0%;
+    gap: 4px;
+}

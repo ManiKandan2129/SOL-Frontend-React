@@ -1,0 +1,298 @@
+
+#home-container{
+    padding-bottom: 20px;
+    overflow-x: hidden; 
+    
+
+}
+.poster{
+    width: 100%;
+    height: 400px;
+    background: linear-gradient(to right, #000000, #3C3C3C); 
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+    flex-wrap: wrap;  
+}
+
+
+
+.description{
+    color: white;
+    margin-top: 20px;
+}
+
+
+
+.poster-image{
+    height: 80px;
+}
+
+.poster-tshirt{
+    height: 250px; 
+    filter: drop-shadow(0 0 0.75rem #232323);
+    transition: transform 0.5s ease-in-out;
+}
+
+.poster-tshirt:hover {
+    transform: scale(1.10);
+}
+
+#home-container{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+.sub-heading{
+    margin-top: 40px;
+    font-size: 24px;
+    padding: 8px 25px;
+    border-radius: 4px;
+    border: 2px solid #1D1D1D;
+    color: #1D1D1D;
+    margin-bottom: 20px;
+}
+
+.home-btn {
+    border-radius: 4px;
+}
+
+
+
+.card-item {
+    display: flex;
+    justify-content: center;
+    padding: 10px 15px;
+   
+}
+
+.slick-slide {
+    display: flex !important;;
+    justify-content: center;
+}
+
+.slick-list {
+    overflow: hidden; /* Hide the horizontal scrollbar */
+}
+
+#row-5{
+    margin-top: 40px;
+    padding: 0 20px;
+}
+
+.category-image {
+    width: 100%;
+    height: auto; 
+    object-fit: cover; 
+    border-radius: 20px; 
+    transition: transform 0.5s ease-in-out;
+  }
+
+.category-col{
+    padding: 10px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}  
+
+.image-container{
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+    border-radius: 20px;
+}
+
+.img-text{
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    font-weight: bold;
+    position: absolute;
+    bottom: 0;
+    left: 10px;
+    z-index: 1;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+    transition: opacity 0.3s ease;
+}
+
+.image-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); 
+    opacity: 0;
+    transition: opacity 0.5s ease; 
+    z-index: 1;
+    border-radius: 20px; 
+}
+
+.image-container:hover .category-image {
+    transform: scale(1.1); 
+}
+
+.image-container:hover::before {
+    opacity: 1; 
+}
+
+.image-container:hover {
+    transform: scale(1.05); 
+}
+
+.cat-img-title{
+  margin-bottom: 35px;
+  text-transform: uppercase;
+  font-size: 30px;
+  margin-top: 25px;
+}
+
+#row-6{
+    margin-top: 90px;  
+}
+
+.poster1-image{
+    width: 100%;
+}
+
+#row-7{
+    margin-top: 70px;  
+}
+
+.btn-groups{
+    display: flex;
+    gap: 20px;
+}
+
+.cat-btn{
+    background: none;
+    padding: 8px 10px;
+    border-radius: 18px;
+    font-size: 14px;
+    border: 1px solid black;
+}
+
+.cat-btn:hover{
+    background-color: #000000;
+    color: white;
+}
+
+#row-8{
+    margin-top: 50px;  
+}
+
+
+
+@media (max-width: 768px) {
+    .poster {
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+    }
+
+    
+
+    .poster-image, .poster-tshirt {
+        margin: 0 auto;
+    }
+    
+}
+
+@media (max-width: 480px) {
+    .sub-heading {
+        font-size: 18px;
+    }
+
+    .home-btn {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+    .poster-left-content{
+        display: flex; 
+        flex-direction: column;
+        text-align: left;
+        margin-top: 20px;
+    }
+    .description{
+        font-size: 13px;
+        padding: 0 25px;
+        margin-bottom: 30px;
+    }
+    .poster-tshirt{
+        height: 200px; 
+        margin-bottom: 20px;
+    }
+    .poster-image{
+        height: 65px;
+    }
+    .card-item{
+        padding: 0 5px;
+    }
+    .category-image{
+        border-radius: 15px;
+    }
+    .category-col{
+        padding: 8px 8px ;
+    }
+    .img-text {
+        font-size: 1rem;  
+      }
+      .cat-img-title{
+        margin-bottom: 35px;
+        font-size: 25px;
+        margin-top: 10px;
+      }  
+      #row-6{
+        margin-top: 40px;
+      }
+    
+}
+
+
+
+
+
+::-webkit-scrollbar {
+    width: 12px;  /* Change this value to adjust scrollbar width */
+    height: 12px; /* Change this value to adjust scrollbar height */
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: black;  /* Track color */
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: black; /* Thumb color */
+    border-radius: 10px;    /* Thumb border radius */
+    border: 3px solid #f1f1f1; /* Adds padding around thumb */
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555; /* Thumb color on hover */
+  }
+  
+  /* Scrollbar styles for Firefox */
+  html {
+    scrollbar-width: thin; /* "auto" or "thin" */
+    scrollbar-color: #888 black; /* Thumb and track color */
+  }
+  
+  /* Additional general scrollbar styles */
+  body {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  
+  body::-webkit-scrollbar {
+    display: none;  /* Chrome, Safari, and Opera */
+  }
+
+
+

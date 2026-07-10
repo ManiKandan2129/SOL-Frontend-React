@@ -1,0 +1,23 @@
+.card-custom {
+  border: none; 
+  cursor: pointer;
+  width: 100%; /* Ensure full width of its container */
+}
+
+.card-custom .card-title {
+  font-size: 14px; 
+}
+
+.card-custom .card-text {
+  font-size: 12px; 
+}
+
+.card-custom .card-img-top {
+  width: 100%; 
+  height: auto; 
+  border-radius: 5px;
+}
+
+.card-custom .card-body {
+  padding: 10px; /* Add some padding for spacing */
+}

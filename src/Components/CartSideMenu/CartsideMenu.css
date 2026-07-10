@@ -1,0 +1,174 @@
+.cart-menu-header {
+    padding: 20px;
+    font-weight: bold;
+    position: relative;
+  }
+  
+  .cart-menu-divider {  
+    border-top: 2px solid rgb(0, 0, 0);
+    margin: 0;
+  }
+  
+  .b-Close-icon {
+    position: absolute;
+    top: 15px;
+    right: 10px;
+    font-size: 30px; 
+    cursor: pointer;
+  }
+  
+  .cart-item-container {
+    padding: 16px;
+    height: calc(100vh - 230px);
+    overflow-y: scroll; 
+    overflow-x: hidden; 
+  }
+
+    .cart-item-container::-webkit-scrollbar {
+        width: 8px; 
+    }
+
+    .cart-item-container::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+        border-radius: 10px; 
+    }
+
+    .cart-item-container::-webkit-scrollbar-thumb {
+        background: #888; 
+        border-radius: 10px; 
+    }
+
+    .cart-item-container::-webkit-scrollbar-thumb:hover {
+        background: #555; 
+    }
+
+   
+    .cart-item-container {
+        scrollbar-width: thin; 
+        scrollbar-color: #888 #f1f1f1; 
+    }
+  
+  .b-cart-card {
+    display: flex;
+    gap: 15px;
+    padding: 10px 10px 20px 10px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 15px;
+  }
+  
+  .b-cart-image {
+    width: 80px;
+    height: 120px; 
+    object-fit: cover; 
+  }
+  
+  .b-card-content {
+    flex-grow: 1; 
+    position: relative;
+  }
+  
+  .b-card-content h5 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  
+  .b-card-content p {
+    margin: 8px 0;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .b-price{
+    position: absolute;
+    bottom: 10px;
+    right: 15px;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+  }
+  
+  .b-card-content span {
+    font-weight: 400;
+  }
+
+  .quantity-selector {
+    display: flex;
+    align-items: center;
+    margin-top: 15px; 
+    border: 1px solid rgb(195, 195, 195);
+    width: max-content;
+    border-radius: 2px;
+    justify-content: center;
+  }
+  
+  .quantity-selector .btn {
+    width: 25px; 
+    height: 25px;
+    padding: 0; 
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    background-color: transparent;
+    color: black;
+    border: none;
+  }
+
+  .quantity-selector .btn:hover{
+    background-color: black;
+    color: white;
+    border-radius: 0;
+  }
+  
+  .qty-field {
+    width: 25px; 
+    height: 25px;
+    text-align: center; 
+    font-size: 14px; 
+    border: none;
+    padding-left: 0px;
+    padding-right: 0px;
+    margin: 0 !important;
+    background-color: transparent;
+    font-weight: 400;
+  }
+
+  .b-total-container{
+    border-top: 1px solid rgb(218, 217, 217);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 130px; /* Set fixed height */
+  }
+
+  .b-header{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 25px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .b-header h5{
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .b-total-container p{
+    font-size: 12px;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .b-total-container button{
+    font-size: 15px;
+    text-align: center;
+    margin-top: 10px;
+    width: 90%;
+    border-radius: 0;
+    padding: 10px 15px;
+  }
+  
+  

@@ -1,0 +1,123 @@
+    .content {
+        padding-top: 40px; 
+    }
+    .bg-light {
+        background-color: white !important; 
+    }
+  
+    /* General scrollbar styles for WebKit browsers (Chrome, Safari) */
+    .sidebar::-webkit-scrollbar {
+        width: 8px; 
+    }
+    
+    .sidebar::-webkit-scrollbar-track {
+        background: #f1f1f1; 
+    }
+    
+    .sidebar::-webkit-scrollbar-thumb {
+        background: #888; 
+        border-radius: 10px; 
+    }
+    
+    .sidebar::-webkit-scrollbar-thumb:hover {
+        background: #555; 
+    }
+    
+    /* General scrollbar styles for Firefox */
+    .sidebar {
+        scrollbar-width: thin;
+        scrollbar-color: #888 #f1f1f1; 
+    }
+
+    .sidebar{
+       div{
+        padding-left: 20px;
+       }
+        h4{
+            padding-left: 30px;
+            margin-bottom: 20px;
+        }
+    }
+
+
+    .mobile-dropdown {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px;
+        background-color: white;
+        border-top: none;
+        border-bottom: 1px solid #ecebeb;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background-color 0.3s ease;
+      }
+      
+      .mobile-dropdown:hover {
+        background-color: #f0f0f0;
+      }
+      
+      .dropdown-icon {
+        transition: transform 0.3s ease;
+      }
+      
+      .dropdown-icon.open {
+        transform: rotate(180deg);
+      }
+      
+      .mobile-dropdown-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.5s ease-out, padding 0.3s ease;
+        padding: 0 15px;
+        border-bottom: 1px solid #ddd;
+
+        input{
+          margin-top: 10px;
+          height: 15px;
+          width: 15px;
+        }
+        label{
+          margin-left: 8px;
+        }
+      }
+      
+      .mobile-dropdown-content.open {
+        max-height: 500px;
+        padding: 15px 15px;
+      }
+      
+      .f-sub {
+        margin: 10px 0;
+        font-size: 14px;
+        color: #333;
+      }
+
+      .prd-header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 40px;
+        p{
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 0;
+        }     
+      }
+
+      .card-column{
+        margin-top: 30px;
+      }
+ 
+      .custom-react-select {
+        width: 250px; 
+        font-size: 14px; 
+      }
+      
+    
+  
+  @media (max-width: 767px) {
+    .card-column{
+        padding: 0 3px 0 3px ;
+    }
+  }
